@@ -1,14 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="شعار محمد عبد العزيز المحارفي">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a2a6c"/>
-      <stop offset="0.55" stop-color="#b21f1f"/>
-      <stop offset="1" stop-color="#fdbb2d"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1D3A"/>
+      <stop offset="100%" stop-color="#1C3362"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5BC63"/>
+      <stop offset="100%" stop-color="#B8862B"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="120" fill="url(#g)"/>
-  <g fill="#fff" font-family="Cairo, Arial, sans-serif" text-anchor="middle">
-    <text x="256" y="250" font-size="58" font-weight="900">9'DE</text>
-    <text x="256" y="320" font-size="34" font-weight="700">#DEFJHE " 2,', " -/J/</text>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="6"/>
+  <!-- Architectural window frame / prism monogram -->
+  <g transform="translate(108, 108)">
+    <rect x="0" y="0" width="296" height="296" rx="28" fill="none" stroke="url(#gold)" stroke-width="22"/>
+    <line x1="148" y1="0" x2="148" y2="296" stroke="url(#gold)" stroke-width="16"/>
+    <line x1="0" y1="168" x2="296" y2="168" stroke="url(#gold)" stroke-width="16"/>
+    <!-- Subtle diagonal glass sheen -->
+    <polygon points="24,24 128,24 24,146" fill="#E5BC63" fill-opacity="0.18"/>
+    <polygon points="168,188 272,188 168,272" fill="#E5BC63" fill-opacity="0.18"/>
+    <rect x="190" y="46" width="60" height="80" rx="8" fill="url(#gold)" fill-opacity="0.9"/>
   </g>
 </svg>
